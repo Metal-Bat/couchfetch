@@ -1,0 +1,11 @@
+version = 1
+name = "Lagoon"
+scene = "ocean"
+accent = [133, 255, 182]
+speed = 0.8
+smoothing_ms = 1200
+
+[bindings]
+motion = "ram"
+density = "cpu"
+glow = "disk"
